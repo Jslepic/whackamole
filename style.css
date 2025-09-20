@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: white;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+    background-color: white;
+    color: black;
+    position: relative;
+}
+
+.timer {
+    position: absolute;
+    right: 30px;
+    top: 25px;
+    font-size: 20px;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    grid-template-rows: repeat(3, 200px);
+    gap: 10px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.block {
+    border: 2px solid brown;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.block img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: none; /* hidden until mole appears */
+}
